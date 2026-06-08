@@ -1,0 +1,26 @@
+IMPORTANT LINK:
+https://www.javatpoint.com/introduction-to-cloud-computing
+https://www.javatpoint.com/aws-tutorial
+https://www.javatpoint.com/iot-internet-of-things
+https://www.javatpoint.com/cloud-computing-tutorial
+https://apprenda.com/library/cloud/introduction-to-cloud-computing/
+https://www.zdnet.com/article/the-top-cloud-providers-of-2021-aws-microsoft-azure-google-cloud-hybrid-saas/
+
+COURSE, BOOK AND PPT:
+Services Computing. Semantic Web and Cloud Computing
+https://www.cs.mun.ca/courses/cs6910/6910-outline.pdf
+
+LINK SLIDE:
+https://www.cs.ucf.edu/~dcm/Teaching/COP6087-Fall2013/Slides/
+https://www.cs.ucf.edu/~dcm/Teaching/COP6087-Fall2013/
+
+
+SLIDE AND COURSE LIST:
+Department of Computer Science and Technology
+https://www.cl.cam.ac.uk/teaching/1819/CloudComp/assessment.html
+https://www.cl.cam.ac.uk/teaching/1819/CloudComp/lectures/
+
+
+
+
+
